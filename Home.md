@@ -8,6 +8,7 @@ Welcome to the blogger-theme-bit wiki!
 
 ### Misc
 - [Bloggerのお役立ち情報をまとめていくブログです](https://blogger-learning-rab.blogspot.com/)
+- [ExpressとTypeScriptの環境構築](https://zenn.dev/chida/articles/882d9fb1d71fa1)
 - [JetTheme](https://www.jettheme.com/)
 - [jettheme/core](https://github.com/jettheme/core)
 - [tailwindcss](https://tailwindcss.com/)
