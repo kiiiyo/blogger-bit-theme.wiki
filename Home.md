@@ -6,3 +6,7 @@ Welcome to the blogger-theme-bit wiki!
 - [JetTheme](https://www.jettheme.com/)
 - [jettheme/core](https://github.com/jettheme/core)
 - [tailwindcss](https://tailwindcss.com/)
+
+### XML 
+
+-[xmlbuilder2](https://oozcitak.github.io/xmlbuilder2/)
